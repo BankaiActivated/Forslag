@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Lund Maskin AS">
+  <rect width="64" height="64" rx="8" fill="#0f172a"/>
+  <path d="M10 46h44" stroke="#f59e0b" stroke-width="3" stroke-linecap="round"/>
+  <path d="M16 46V28l10-8 8 6 14-12v32" fill="none" stroke="#f8fafc" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="22" cy="46" r="4" fill="#f59e0b"/>
+  <circle cx="42" cy="46" r="4" fill="#f59e0b"/>
+</svg>
