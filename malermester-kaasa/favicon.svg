@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Kaasa">
+  <rect width="64" height="64" rx="8" fill="#1d332c"/>
+  <path d="M18 46V18h8.2l9.1 16.4L44.4 18H52v28h-6.4V29.2L38.2 46h-5.5L25.4 29.2V46H18z" fill="#e8d7b8"/>
+  <rect x="18" y="50" width="28" height="2.2" fill="#b08968"/>
+</svg>
