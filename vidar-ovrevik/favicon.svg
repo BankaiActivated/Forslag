@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Vidar Øvrevik AS">
+  <rect width="64" height="64" rx="6" fill="#12171a"/>
+  <path d="M8 48h48v6H8z" fill="#b45309"/>
+  <path d="M12 44h12l5-18h9l4 9h12l4 9H12z" fill="#f59e0b"/>
+  <circle cx="22" cy="48" r="4.2" fill="#12171a"/>
+  <circle cx="46" cy="48" r="4.2" fill="#12171a"/>
+  <path d="M38 26l14-12 3.4 4.2-12.2 11.2z" fill="#e2e8f0"/>
+</svg>
