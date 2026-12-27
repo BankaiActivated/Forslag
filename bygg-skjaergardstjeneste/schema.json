@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": ["HomeAndConstructionBusiness", "LocalBusiness"],
+  "name": "Bygg & Skjærgårdstjeneste AS",
+  "legalName": "BYGG & SKJÆRGÅRDSTJENESTE AS",
+  "url": "https://bstj.no/",
+  "telephone": "+4790010054",
+  "email": "post@bstj.no",
+  "foundingDate": "2005-10-25",
+  "taxID": "988890332",
+  "vatID": "NO988890332MVA",
+  "image": "https://bstj.no/og.jpg",
+  "description": "Byggfirma i Lillesand. Nybygg, tilbygg, restaurering, vedlikehold, brygger og vaktmestertjenester.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Bergstø 80",
+    "postalCode": "4790",
+    "addressLocality": "Lillesand",
+    "addressRegion": "Agder",
+    "addressCountry": "NO"
+  },
+  "areaServed": [
+    { "@type": "City", "name": "Lillesand" },
+    { "@type": "AdministrativeArea", "name": "Agder" }
+  ],
+  "knowsAbout": [
+    "Nybygg",
+    "Tilbygg",
+    "Restaurering",
+    "Vedlikehold",
+    "Brygger",
+    "Vaktmestertjenester",
+    "Tømrerarbeid"
+  ]
+}
